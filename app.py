@@ -1,6 +1,6 @@
 from flask import Flask
 
-scripts = [{"Name": "cool script", "Code": "-- hello"}]
+scripts = [{"Name": "cool script", "Code": "-- hello", "Author": "StudiosGame9", "Type": "Script"}]
 
 app = Flask(__name__)
 
